@@ -1,0 +1,12 @@
+{
+  "name": "aadhaar-number-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check an Indian Aadhaar number for the right length, a valid first digit and the Verhoeff checksum. Offline, no dependencies.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
